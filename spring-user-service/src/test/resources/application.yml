@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/springusers_db
+    username: your_password
+    password: your_password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
